@@ -6,5 +6,7 @@ Max7219
 |MD_MAX72xx | 2.10.0  |
 |MD_Parola  | 2.7.4   |
 
+In MD_MAX library --> src --> MD_MAX72xx.h 
+
 
 
