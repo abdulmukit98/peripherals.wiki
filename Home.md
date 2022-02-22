@@ -5,6 +5,7 @@ Welcome to the peripherals wiki!
 * [Dot matrix](https://github.com/abdulmukit98/peripherals/wiki/Dot-matrix)
 * [Bluetooth Serial](https://github.com/abdulmukit98/peripherals/wiki/Bluetooth-Serial) [App]
 * [Driver & Ports](https://github.com/abdulmukit98/peripherals/wiki/Driver-&-Ports)
+* [Keypad](https://github.com/abdulmukit98/peripherals/wiki/keypad-4x4)
 
 
 ### Referrals 
